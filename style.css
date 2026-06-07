@@ -1,0 +1,8 @@
+body{margin:0;background:#0b1025;color:white;font-family:Arial;text-align:center;overflow:hidden}
+.screen{display:none;height:100vh;justify-content:center;align-items:center;flex-direction:column}
+.active{display:flex}
+button{padding:14px 24px;border-radius:30px;border:none;cursor:pointer}
+#character{font-size:120px;animation:bounce 1.2s infinite}
+#count{font-size:120px;font-weight:bold}
+@keyframes bounce{50%{transform:translateY(-20px)}}
+.stars::before{content:'✨ ✦ ✨ ✦ ✨ ✦ ✨';position:fixed;top:20px;left:0;right:0;font-size:28px}
